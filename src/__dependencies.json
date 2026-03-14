@@ -1,0 +1,10 @@
+{
+  "lucide-react": "latest",
+  "gsap": "latest",
+  "clsx": "latest",
+  "tailwind-merge": "latest",
+  "framer-motion": "latest",
+  "@radix-ui/react-slot": "latest",
+  "@radix-ui/react-tabs": "latest",
+  "@radix-ui/react-separator": "latest"
+}
